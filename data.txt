@@ -1,0 +1,25 @@
+Name: Rohit
+Role: Software Developer / Machine Learning Enthusiast
+
+Education:
+Bachelor of Engineering in Information Technology from SPPU (2022–2026)
+
+Skills:
+Python, Java, Flask, MongoDB, TensorFlow, SQL, AWS, Docker
+
+Experience:
+- Machine Learning Intern at Neurapses Technologies
+- Deep Learning Intern at Anubhooti Solutions
+
+Projects:
+1. Deepfake Image Detection using deep learning models
+2. E-commerce web application
+3. ATS Resume Checker
+
+Achievements:
+- Finalist in L’Oreal Sustainability Challenge
+- Top 6% in Naukri Campus Young Turks Challenge
+- Solved 180+ LeetCode problems
+
+Languages:
+English, Hindi, Marathi
