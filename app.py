@@ -3,19 +3,19 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
 from langchain_community.embeddings import HuggingFaceEmbeddings
 
-# STEP 1: Configure Gemini
+# STEP 1: Configure Gemini API Key
 genai.configure(api_key="AIzaSyCFisibdmEYWGrYsp__5BmbaidiFzyaxdQ")
 
 # STEP 2: Load data
 with open("data.txt", "r") as f:
     text = f.read()
 
-# STEP 3: Split into chunks
+# STEP 3: Split into chunks 
 # splitter
 splitter = RecursiveCharacterTextSplitter(chunk_size=300, chunk_overlap=50)
 docs = splitter.split_text(text)
 
-# STEP 4: Create embeddings (FREE)
+# STEP 4: Create embeddings
 embedding = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 
 # STEP 5: Store in Chroma
@@ -23,7 +23,7 @@ db = Chroma.from_texts(docs, embedding)
 
 # STEP 6: Query function
 def ask_rag(query):
-    # Convert query → embedding
+    # Convert query to embedding
     docs = db.similarity_search(query, k=3)
 
     # Extract context
@@ -47,7 +47,7 @@ Answer clearly:
 
     return response.text
 
-# STEP 7: Run loop
+# STEP 7: Run the loop
 while True:
     q = input("\nAsk about Rohit: ")
     if q.lower() == "exit":
